@@ -1,0 +1,22 @@
+## Losses
+### L1
+Standard L1 loss that compares the generated waveform to the ground truth waveform and measures the absolute distance.
+### L2
+Standard L2 loss that compares the generated waveform to the ground truth waveform and measures the distance and takes its square (for example if the generated sample is at 0.5 and ground truth is at 0.6, the L2 loss would be 0.01)
+### STFT
+Uses Torchaudio's STFT function to calculate magnitude and phase values for a series of frequency bins, computing the difference between the generated and ground truth sound.
+
+Parameters/Modifiers:
+* stftcustom: Allows for setting a range of frequencies to pay attention to, defined in the stftcustom_start and stftcustom_end values. 0.0 is 0 hz, 1.0 is the Nyquist frequency.
+* stft_mag_weight_shift: Determines whether the loss increases for frequencies that are too loud (set this to less than 0), or too soft (set this to greater than 0). must be > -1 and < 1.
+* stft_sc_factor: Weight for spectral convergence loss
+* stft_mag_factor: Weight for magnitude loss
+
+### DC Offset
+Measures the difference in average value between the generated and ground truth signal.
+
+## Discriminators (in progress)
+### MSD
+### MPD
+### MSD Melgan
+### Hifi
