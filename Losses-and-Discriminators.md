@@ -17,6 +17,7 @@ Measures the difference in average value between the generated and ground truth 
 
 ## Discriminators (in progress)
 ### MSD
-### MPD
+### MPD (Multi-Period Discriminator)
+Analyzes consecutive sub-segments of a clip to find patterns and uses those to differentiate true audio from generated audio.
 ### MSD Melgan
 ### Hifi
