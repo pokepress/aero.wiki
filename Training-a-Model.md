@@ -13,3 +13,7 @@ In either case, you'll want to make sure that the high and low-resolution audio 
 4. At similar volumes: This is definitely something that can be fixed in post, but it helps to have some parts that will be similar enough that you can compare volumes between the high and low-resolution audio. If your low-resolution audio will have significant noise, your high-resolution audio should probably be a bit softer to compensate.
 
 To make all this easier, I've created a [set of test tones](https://www.mediafire.com/file/bl6h8axcoyawydn/Track_calibration_tones.wav/file) that you can put at the beginning of tracks to aid in alignment. It starts with a few clicks, followed by tones at 440, 880, and 1320 hz.
+
+## Selecting Losses & Discriminators
+
+I generally recommend using the stft loss in combination with the msd melgan discriminator, which seems to produce results with fairly natural sound, though you will need to adjust the relative weights of the to get a proper balance. The initial learning rate should be in the -4 or -5 exponent range (too low can result in a case where the output sound is a series of soft buzzes), and set the discriminator learning rate at the same or a slightly lower value.
