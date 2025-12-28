@@ -2,3 +2,5 @@
 * **randomize_phase:** Randomly flips the waveform of the lq and gt clips.
 * **swap_channels:** Randomly swaps the audio channels in the lq and gt clips. (Stereo only)
 * **mixup:** Randomly mixes the lq and gt clips with audio from another audio clip in the batch at a ratio of between 40 and 60%.
+* **lowpass_lr:** Randomly lowpasses lr audio within the top octave (sample rate/2 to sample rate/4). Useful when sample rate of lr audio exceeds fidelity of lr audio.
+* **highpass_lr:** Randomly highpasses lr audio within low frequencies (sample rate/200 to 0).
