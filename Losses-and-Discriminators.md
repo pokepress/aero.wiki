@@ -12,6 +12,7 @@ Parameters/Modifiers:
 * stft_sc_factor: Weight for spectral convergence loss. Measures loss both in terms of magnitude and phase.
 * stft_mag_factor: Weight for magnitude loss
 * stft_trans_factor: Weight for "transient/tranitional" loss. Measures whether frequency components increase/decrease at the correct times.
+* stft_phase_weight: Weight for phase portion of STFT loss.
 
 ### DC Offset
 Measures the difference in average value between the generated and ground truth signal.
