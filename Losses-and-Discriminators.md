@@ -8,7 +8,7 @@ Uses Torchaudio's STFT function to calculate magnitude and phase values for a se
 
 Parameters/Modifiers:
 * stftcustom: Allows for setting a range of frequencies to pay attention to, defined in the stftcustom_start and stftcustom_end values. 0.0 is 0 hz, 1.0 is the Nyquist frequency.
-* stft_mag_weight_shift: Determines whether the loss increases for frequencies that are too loud (set this to less than 0), or too soft (set this to greater than 0). must be > -1 and < 1. Setting this to a negative number (perhaps between -0.1 and =0.2) can help if the process is producing too many artifacts, or if it's not removing defects from the source lq audio as well as you like, but it will (probably) also decrease how much frequencies are reconstructed.
+* stft_mag_weight_shift: Determines whether the loss increases for frequencies that are too loud (set this to less than 0), or too soft (set this to greater than 0). must be > -1 and < 1. Setting this to a negative number (perhaps between -0.1 and -0.2) can help if the process is producing too many artifacts, or if it's not removing defects from the source lq audio as well as you like, but it will (probably) also decrease how much frequencies are reconstructed.
 * stft_sc_factor: Weight for spectral convergence loss. Measures loss both in terms of magnitude and phase.
 * stft_mag_factor: Weight for magnitude loss
 * stft_trans_factor: Weight for "transient/tranitional" loss. Measures whether frequency components increase/decrease at the correct times.
