@@ -20,6 +20,9 @@ Measures the difference in average value between the generated and ground truth 
 ### Stereo
 For two-channel outputs, calculates the **difference** between the two channels and compares the generated audio to the ground truth.
 
+### Fuzzy Stereo
+Instead of comparing every sample, groups ranges of samples and compares that way. Useful for cases where the audio can be aligned closely, but not consistently to one sample (such as analog audio from a three-head deck).
+
 ## Discriminators (in progress)
 ### MSD
 ### MPD (Multi-Period Discriminator)
