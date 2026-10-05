@@ -13,6 +13,7 @@ Parameters/Modifiers:
 * stft_mag_factor: Weight for magnitude loss
 * stft_trans_factor: Weight for "transient/transitional" loss. Measures whether frequency components increase/decrease at the correct times.
 * stft_phase_weight: Weight for phase portion of STFT loss.
+* lr_penalty: For certain losses (STFT and fuzzy stereo), penalizes the model if it has altered values to be worse than the LR version.
 
 ### DC Offset
 Measures the difference in average value between the generated and ground truth signal.
